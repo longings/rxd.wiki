@@ -1,0 +1,9 @@
+Welcome to the rxd user page!
+* * RXD USER
+
+Create a User Model, and build a User login/register System, use the Nginx Server 
+
+requirements:
+. . Django == 1.11.2
+. . Nginx == 1.13.2
+. . 
